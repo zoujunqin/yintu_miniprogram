@@ -1,0 +1,12 @@
+{
+  "hooks": {
+    "PreToolUse": [],
+    "PostToolUse": []
+  },
+  "enableAllProjectMcpServers": true,
+  "env": {
+    "HTTP_PROXY": "http://127.0.0.1:19828",
+    "HTTPS_PROXY": "http://127.0.0.1:19828",
+    "NO_PROXY": "localhost,127.0.0.1,*.local"
+  }
+}

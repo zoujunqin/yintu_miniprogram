@@ -1,0 +1,19 @@
+{
+  "appid": "touristappid",
+  "projectname": "spring-slumber-miniprogram",
+  "miniprogramRoot": "dist/weapp/",
+  "setting": {
+    "urlCheck": true,
+    "es6": true,
+    "enhance": true,
+    "postcss": true,
+    "minified": true,
+    "compileHotReLoad": true
+  },
+  "compileType": "miniprogram",
+  "condition": {},
+  "editorSetting": {
+    "tabIndent": "insertSpaces",
+    "tabSize": 2
+  }
+}

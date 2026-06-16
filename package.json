@@ -1,0 +1,44 @@
+{
+  "name": "@spring-slumber/miniprogram",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Spring Slumber Taro miniprogram",
+  "scripts": {
+    "dev": "taro build --type weapp --watch",
+    "build": "taro build --type weapp",
+    "build:weapp": "taro build --type weapp",
+    "typecheck": "tsc --noEmit",
+    "clean": "rimraf dist",
+    "postinstall": "weapp-tw patch"
+  },
+  "dependencies": {
+    "@babel/runtime": "^7.27.0",
+    "@nutui/nutui-react-taro": "^3.0.19-cpp.22-3",
+    "@tarojs/components": "^4.2.0",
+    "@tarojs/helper": "^4.2.0",
+    "@tarojs/plugin-framework-react": "^4.2.0",
+    "@tarojs/plugin-platform-weapp": "^4.2.0",
+    "@tarojs/react": "^4.2.0",
+    "@tarojs/runtime": "^4.2.0",
+    "@tarojs/shared": "^4.2.0",
+    "@tarojs/taro": "^4.2.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.27.0",
+    "@babel/plugin-proposal-decorators": "^7.29.0",
+    "@tarojs/cli": "^4.2.0",
+    "@tarojs/vite-runner": "^4.2.0",
+    "@vitejs/plugin-react": "^4.7.0",
+    "@types/node": "^22.15.0",
+    "@types/react": "^18.3.20",
+    "@types/react-dom": "^18.3.6",
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.3",
+    "rimraf": "^6.0.1",
+    "tailwindcss": "^3.4.19",
+    "weapp-tailwindcss": "^4.11.2",
+    "typescript": "^5.8.3"
+  }
+}

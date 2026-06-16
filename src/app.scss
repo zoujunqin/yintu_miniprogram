@@ -1,0 +1,25 @@
+@use 'tailwindcss/base' as *;
+@use 'tailwindcss/components' as *;
+@use 'tailwindcss/utilities' as *;
+
+@import '@nutui/nutui-react-taro/dist/style.css';
+
+page {
+  min-height: 100%;
+  color: #28311f;
+  background:
+    radial-gradient(circle at 15% 12%, rgba(255, 255, 255, 0.84), transparent 26%),
+    linear-gradient(150deg, #f8f2e8 0%, #e7ecd8 48%, #cfd8b5 100%);
+  font-family:
+    'Iowan Old Style',
+    'Georgia',
+    serif;
+}
+
+view,
+text,
+button,
+input,
+textarea {
+  box-sizing: border-box;
+}
